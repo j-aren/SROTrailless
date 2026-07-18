@@ -1,6 +1,6 @@
 # SRO Trailless
 
-Fixes corrupted or invisible in-game cursors on AMD GPUs — without the mouse-trail ghosting, and without installing anything.
+Fixes corrupted or invisible in-game cursors on AMD GPUs, without the mouse-trail ghosting, and without installing anything.
 
 ## The problem
 
@@ -17,7 +17,7 @@ The trails value is stored as a **signed** number. Any non-zero value enables th
 
 The Windows Control Panel won't let you go below 2, but the API and registry accept -1 just fine.
 
-`trailless.py` watches for your game's process, applies `MouseTrails = -1` while it runs, and restores your normal cursor settings the moment the game closes. It can optionally force the game window into borderless fullscreen too.
+`SROTrailless.py` watches for your game's process, applies `MouseTrails = -1` while it runs, and restores your normal cursor settings the moment the game closes. It can optionally force the game window into borderless fullscreen too.
 
 ## Usage
 
@@ -34,7 +34,7 @@ Leave it running while you play. Ctrl+C to quit; settings are restored automatic
 
 To run it invisibly at startup: create a shortcut to the script using `pythonw.exe` instead of `python.exe` and drop it in your `shell:startup` folder.
 
-## Manual one-off version
+## Manual one-off version (May or may not work, it did not for me)
 
 Don't want a background script? Set it yourself:
 
